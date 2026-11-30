@@ -26,7 +26,8 @@
     "on-scroll-down": "niri msg action focus-workspace-down",
     "format-icons": {
       "default": "",
-      "active": "󱓻"
+      "active": ""
+
     }
   },
     "load": {
