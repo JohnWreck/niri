@@ -86,7 +86,8 @@ layout {
         //off
 
         width 3
-        active-color "#98971A"
+        //active-color "#98971A"
+        active-color "#fabd2f"
         inactive-color "#282828"
         urgent-color "#CC241D"
     }
@@ -143,9 +144,13 @@ window-rule {
 }
 
 window-rule {
+    match app-id="brave-origin"
+    open-floating false
+}
+window-rule {
     match app-id="steam"
     open-on-workspace "Steam"
-    open-maximized true
+    open-floating false
 }
 
 window-rule {
@@ -280,9 +285,7 @@ binds {
     Mod+Period  { consume-window-into-column; }
     Mod+Shift+Period { expel-window-from-column; }
 
-    Mod+R { switch-preset-column-width; }
-    Mod+Ctrl+R { switch-preset-window-height; }
-    Mod+Shift+R { reset-window-height; }
+    Mod+Minus { switch-preset-column-width; }
     Mod+F { maximize-column; }
     Mod+Shift+F { fullscreen-window; }
     Mod+Ctrl+F { expand-column-to-available-width; }
@@ -290,7 +293,6 @@ binds {
     Mod+Ctrl+C { center-visible-columns; }
 
     Mod+W      { toggle-window-floating; }
-    Mod+Shift+Minus { switch-focus-between-floating-and-tiling; }
 
     Mod+S { toggle-column-tabbed-display; }
 
