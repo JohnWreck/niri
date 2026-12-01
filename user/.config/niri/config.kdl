@@ -8,7 +8,7 @@
 // https://yalter.github.io/niri/Configuration:-Input
 input {
     keyboard {
-        repeat-rate 50
+        repeat-rate 100
         repeat-delay 200
         xkb {
             layout "hr"
@@ -198,7 +198,7 @@ window-rule {
 
 window-rule {
     match is-active=false
-    opacity 0.9
+    opacity 1.00
 }
 
 window-rule {
@@ -240,8 +240,8 @@ binds {
     Mod+Shift+Up    { move-column-to-monitor-up; }
     Mod+Shift+Right { move-column-to-monitor-right; }
 
-    Mod+WheelScrollDown      { focus-column-right; }
-    Mod+WheelScrollUp        { focus-column-left; }
+    Mod+WheelScrollDown   cooldown-ms=150   { focus-column-right; }
+    Mod+WheelScrollUp     cooldown-ms=150   { focus-column-left; }
     Mod+Shift+WheelScrollDown      cooldown-ms=150 { focus-window-or-workspace-down; }
     Mod+Shift+WheelScrollUp        cooldown-ms=150 { focus-window-or-workspace-up; }
 
